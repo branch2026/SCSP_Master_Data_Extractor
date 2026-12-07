@@ -1,0 +1,139 @@
+{
+  "passed": true,
+  "checks": {
+    "old_sample": true,
+    "new_sample": true,
+    "repeat": true,
+    "old_roundtrip": true,
+    "old_versions": true,
+    "old_models": true,
+    "old_set_owners": true,
+    "new_roundtrip": true,
+    "new_versions": true,
+    "new_models": true,
+    "new_set_owners": true,
+    "truncated": true,
+    "root_header": true,
+    "record_header": true,
+    "trailing": true,
+    "fallback": true,
+    "mixed_rejected": true
+  },
+  "old_report": {
+    "tool_version": "V0.3.1-dev",
+    "game_version": "2.20.0",
+    "resource_version": "20006550@aJT1TA1sM/Fo2jV52cTYMHM=",
+    "index_entries": 194545,
+    "inputs": [
+      {
+        "name": "masterdata.bytes",
+        "resource_type": 66,
+        "file": "GLU2VKXDMLCHYRGHLCFLUPSU4E",
+        "raw_bytes": 1047983,
+        "decoded_bytes": 4016657,
+        "raw_sha256": "54fc084c0bbdfc8036ea7e8cab674e9a4e6b51741295d156d556e1a1cb171ab4",
+        "decoded_sha256": "19b3debe177127954b45ea438d1f01e1931993013efc220a17f6cd3bd028c353"
+      },
+      {
+        "name": "localizetext.bytes",
+        "resource_type": 66,
+        "file": "3LYZ63EHARENRZTEWKXHGPZDNQ",
+        "raw_bytes": 1906492,
+        "decoded_bytes": 9027694,
+        "raw_sha256": "eab748c76348e36fa6e7d99897ffd35f7d1730f4e839d54ac6b9a41f1736b0bf",
+        "decoded_sha256": "bb9c9c6ccd3ca0adcfec17e9542bc0296a0f6369581f0bedbb5ca2704c882144"
+      }
+    ],
+    "localize_tables": 5759,
+    "localize_texts": 145671,
+    "identity_records": 193,
+    "localized_songs": 192,
+    "unmatched": [
+      "175_hnotri"
+    ],
+    "master_scope": "same-game resource version validated at extraction time; full sequential candidate wire layout; field semantics and runtime rules not fully verified",
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "integrity": "size + recomputed index file identifier + local SHA256; not authoritative content hash",
+    "runway_records": 93,
+    "runway_audio_matches": 93,
+    "runway_cover_candidates": 93,
+    "runway_song_links": 92,
+    "runway_status": "candidate_structure_verified",
+    "status": "PASS_STRUCTURAL_SAMPLE",
+    "schema_compatibility": {
+      "policy": "same_game_version_dynamic_structure_validation",
+      "schema_reference_resource": "20006550@aJT1TA1sM/Fo2jV52cTYMHM=",
+      "input_resource": "20006550@aJT1TA1sM/Fo2jV52cTYMHM=",
+      "result": "PASS",
+      "reference_sample": true,
+      "semantic_scope": "candidate layout; not authoritative Formatter or runtime verification"
+    },
+    "master_status": "PASS_STRUCTURAL_SAMPLE",
+    "master_tables": 183,
+    "master_records": 106258,
+    "master_bytes": 4016657,
+    "wardrobe_records": 13127,
+    "character_records": 42,
+    "unresolved_count": 141
+  },
+  "new_report": {
+    "tool_version": "V0.3.1-dev",
+    "game_version": "2.20.0",
+    "resource_version": "20006600@cvylmmLAvxVozqD8Vb6jQWo=",
+    "index_entries": 195513,
+    "inputs": [
+      {
+        "name": "masterdata.bytes",
+        "resource_type": 66,
+        "file": "HRMI25YYPJ57M4WX7Z6J3TR6KA",
+        "raw_bytes": 1052717,
+        "decoded_bytes": 4033403,
+        "raw_sha256": "65145114f59f9ec8e7ed8989a4ba9cfd55c85352e72b0a9681d09dca719dae22",
+        "decoded_sha256": "b5d89847ddb2ad0ba7a24ca891c374b52b29ddbd60dcd4b7be48426d2c1fea80"
+      },
+      {
+        "name": "localizetext.bytes",
+        "resource_type": 66,
+        "file": "W3WHKHLPSXAGZYDFFYUSPTVDYI",
+        "raw_bytes": 1909940,
+        "decoded_bytes": 9054832,
+        "raw_sha256": "7a00e804484c8b98ccd102ce3cddc90ec8345f3a0dbe8f4d56df16a2c34079c8",
+        "decoded_sha256": "ef26b4415b2e253f787f5f0ee5a54cedf3fefafdff43e15a27e3514b9a3a6e1d"
+      }
+    ],
+    "localize_tables": 5776,
+    "localize_texts": 146071,
+    "identity_records": 194,
+    "localized_songs": 193,
+    "unmatched": [
+      "175_hnotri"
+    ],
+    "master_scope": "same-game resource version validated at extraction time; full sequential candidate wire layout; field semantics and runtime rules not fully verified",
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "integrity": "size + recomputed index file identifier + local SHA256; not authoritative content hash",
+    "runway_records": 93,
+    "runway_audio_matches": 93,
+    "runway_cover_candidates": 93,
+    "runway_song_links": 92,
+    "runway_status": "candidate_structure_verified",
+    "status": "PASS_STRUCTURAL_SAMPLE",
+    "schema_compatibility": {
+      "policy": "same_game_version_dynamic_structure_validation",
+      "schema_reference_resource": "20006550@aJT1TA1sM/Fo2jV52cTYMHM=",
+      "input_resource": "20006600@cvylmmLAvxVozqD8Vb6jQWo=",
+      "result": "PASS",
+      "reference_sample": false,
+      "semantic_scope": "candidate layout; not authoritative Formatter or runtime verification"
+    },
+    "master_status": "PASS_STRUCTURAL_SAMPLE",
+    "master_tables": 183,
+    "master_records": 106708,
+    "master_bytes": 4033403,
+    "wardrobe_records": 13206,
+    "character_records": 42,
+    "unresolved_count": 141
+  },
+  "fallback_error": "结构连续读取: ValueError: root member count mismatch"
+}

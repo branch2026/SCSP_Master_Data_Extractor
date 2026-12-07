@@ -1,0 +1,104 @@
+{
+  "old_version": "20006500@J4DbvtN7JR5o2Fo2/VknA0Y=",
+  "new_version": "20006550@aJT1TA1sM/Fo2jV52cTYMHM=",
+  "old_index_count": 194507,
+  "new_index_count": 194545,
+  "index_common": 194507,
+  "inputs": {
+    "character-data.json": "766a56f86709e1693a5bd6fc2eeaefa24dc7cd648c472c14fe3162ba455063e9",
+    "wardrobe-data.json": "0ec57e7c09e6f624c4552fe623adb28cee8be29b2c806750c0c9a36db6f777b3",
+    "official-current-index(1).json": "24b2be3c05898ccf5735298d1ce9ac086df943a2167bf4eaa8f7d4dea0c079fd",
+    "scsp-index.json": "6d3bb91ce1d8505dc5dd19f452ce2d0ae25c7dece1536139c3db879c922538fc"
+  },
+  "characters_equal": false,
+  "old_formations": 117,
+  "new_formations": 0,
+  "formation_status": "not generated: same-version unit.json payloads not supplied",
+  "groups": {
+    "dress": {
+      "old": 3382,
+      "new": 3382,
+      "common": 3382,
+      "resource_id_equal": 3382,
+      "model_overlap": 3382,
+      "old_no_model": 0,
+      "only_new_model": 0,
+      "only_old_model": 0,
+      "model_set_equal": 3382,
+      "old_index_model_errors": 0
+    },
+    "hair": {
+      "old": 4043,
+      "new": 4043,
+      "common": 4043,
+      "resource_id_equal": 4043,
+      "model_overlap": 3945,
+      "old_no_model": 10,
+      "only_new_model": 10,
+      "only_old_model": 0,
+      "model_set_equal": 2593,
+      "old_index_model_errors": 0
+    },
+    "accessory": {
+      "old": 3419,
+      "new": 3419,
+      "common": 3419,
+      "resource_id_equal": 3419,
+      "model_overlap": 2316,
+      "old_no_model": 1103,
+      "only_new_model": 963,
+      "only_old_model": 0,
+      "model_set_equal": 2450,
+      "old_index_model_errors": 0
+    },
+    "headwear": {
+      "old": 2283,
+      "new": 2283,
+      "common": 2283,
+      "resource_id_equal": 2283,
+      "model_overlap": 2283,
+      "old_no_model": 0,
+      "only_new_model": 0,
+      "only_old_model": 0,
+      "model_set_equal": 2283,
+      "old_index_model_errors": 0
+    }
+  },
+  "old_index_master_records": {
+    "root/raw/masterdata.bytes": {
+      "id": "root/raw/masterdata.bytes",
+      "file": "KG4YXUFSKXAMEQD7I5VV2X6U6Q",
+      "size": 1047950
+    },
+    "root/raw/localizetext.bytes": {
+      "id": "root/raw/localizetext.bytes",
+      "file": "BUEZPIG3YLUPOYCHQ3YXLKOYNQ",
+      "size": 1906369
+    }
+  },
+  "new_index_master_records": {
+    "root/raw/masterdata.bytes": {
+      "id": "root/raw/masterdata.bytes",
+      "file": "GLU2VKXDMLCHYRGHLCFLUPSU4E",
+      "size": 1047983
+    },
+    "root/raw/localizetext.bytes": {
+      "id": "root/raw/localizetext.bytes",
+      "file": "3LYZ63EHARENRZTEWKXHGPZDNQ",
+      "size": 1906492
+    }
+  },
+  "sets": {
+    "old": 3260,
+    "new": 3260,
+    "common": 3260,
+    "equal_core_fields": 2089
+  },
+  "legacy_hair_filter": {
+    "exact_selected_base_count": 3196,
+    "total": 4043,
+    "note": "current Viewer sample prep filters _00000; explicit adapter/alternative selection needed"
+  }
+}
+index added,removed,changed 38 0 2
+four samples [(1001, True, True), (1002, True, True), (2001, True, True), (3001, False, True)]
