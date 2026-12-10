@@ -1,8 +1,0 @@
-读取资源索引……
-游戏 2.20.0 / 资源 20006550@aJT1TA1sM/Fo2jV52cTYMHM= / 194,545 条索引
-masterdata.bytes: 1,047,983 → 4,016,657 字节
-localizetext.bytes: 1,906,492 → 9,027,694 字节
-本地化表 5,759 / 文本 145,671 / 歌曲身份 193 / 名称 192
-RUNWAY: 93 条，偏移 2797340–2801341（不含终点）
-结果已写入: /tmp/scsp022-regression
-{'song_full_object': True, 'old_song_mapping': True, 'runway_records_all_fields': True, 'runway_other_metadata_equal': True, 'end_correction': True, 'shifted_real_master_test': True, 'baseline_counts': True}
