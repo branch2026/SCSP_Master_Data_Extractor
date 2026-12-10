@@ -1,0 +1,6 @@
+游戏 2.20.0 / 资源 20006550@aJT1TA1sM/Fo2jV52cTYMHM= / 待获取 2,954,475 字节
+获取 masterdata.bytes
+网络重试 1/2：masterdata.bytes
+网络重试 2/2：masterdata.bytes
+gaierror [Errno -3] Temporary failure in name resolution
+Exit 1; DNS resolution failed before HTTP. No acquisition output published. Not a CDN availability finding.

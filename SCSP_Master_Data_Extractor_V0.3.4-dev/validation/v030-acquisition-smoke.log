@@ -1,0 +1,4 @@
+PASS injected CDN transport with real raw bytes, two exact URLs, transfer and real extraction
+PASS failed acquisition does not overwrite previous files or replace prior parsed view
+PASS second-file failure reports unsaved status, HTTP diagnostics and no staged residue
+ACQUISITION_SMOKE_PASS

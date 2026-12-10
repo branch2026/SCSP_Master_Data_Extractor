@@ -1,0 +1,1916 @@
+{
+  "tables": 183,
+  "rows": 106258,
+  "decoded_bytes": 4016657,
+  "consumed_bytes": 4016657,
+  "reencoded_sha256": "19b3debe177127954b45ea438d1f01e1931993013efc220a17f6cd3bd028c353",
+  "table_details": {
+    "Accessories": {
+      "collection_offset": 1,
+      "end_exclusive": 75223,
+      "bytes": 75222,
+      "count": 3419,
+      "member_count": 6,
+      "layout": "iiiiib",
+      "roundtrip_equal": true,
+      "type_candidate": "MstAccessory"
+    },
+    "AccessoryDifferents": {
+      "collection_offset": 75223,
+      "end_exclusive": 75371,
+      "bytes": 148,
+      "count": 16,
+      "member_count": 2,
+      "layout": "ii",
+      "roundtrip_equal": true,
+      "type_candidate": "MstAccessoryDifferent"
+    },
+    "AccessoryResources": {
+      "collection_offset": 75371,
+      "end_exclusive": 158666,
+      "bytes": 83295,
+      "count": 2768,
+      "member_count": 3,
+      "layout": "isb",
+      "roundtrip_equal": true,
+      "type_candidate": "MstAccessoryResource"
+    },
+    "Achievements": {
+      "collection_offset": 158666,
+      "end_exclusive": 208269,
+      "bytes": 49603,
+      "count": 5511,
+      "member_count": 2,
+      "layout": "ii",
+      "roundtrip_equal": true,
+      "type_candidate": "MstAchievement"
+    },
+    "AdvInfos": {
+      "collection_offset": 208269,
+      "end_exclusive": 323947,
+      "bytes": 115678,
+      "count": 4449,
+      "member_count": 3,
+      "layout": "sbb",
+      "roundtrip_equal": true,
+      "type_candidate": "MstAdvInfo"
+    },
+    "AuditionSettingses": {
+      "collection_offset": 323947,
+      "end_exclusive": 324572,
+      "bytes": 625,
+      "count": 23,
+      "member_count": 3,
+      "layout": "sii",
+      "roundtrip_equal": true,
+      "type_candidate": "MstAuditionSettings"
+    },
+    "BannerGenres": {
+      "collection_offset": 324572,
+      "end_exclusive": 325191,
+      "bytes": 619,
+      "count": 14,
+      "member_count": 3,
+      "layout": "iss",
+      "roundtrip_equal": true,
+      "type_candidate": "MstBannerGenre"
+    },
+    "BirthdayVoices": {
+      "collection_offset": 325191,
+      "end_exclusive": 325585,
+      "bytes": 394,
+      "count": 30,
+      "member_count": 3,
+      "layout": "iii",
+      "roundtrip_equal": true,
+      "type_candidate": "MstBirthdayVoice"
+    },
+    "ChainGroups": {
+      "collection_offset": 325585,
+      "end_exclusive": 328133,
+      "bytes": 2548,
+      "count": 48,
+      "member_count": 4,
+      "layout": "iiia",
+      "roundtrip_equal": true,
+      "type_candidate": "MstChainGroup"
+    },
+    "ChainTalks": {
+      "collection_offset": 328133,
+      "end_exclusive": 331297,
+      "bytes": 3164,
+      "count": 316,
+      "member_count": 3,
+      "layout": "iib",
+      "roundtrip_equal": true,
+      "type_candidate": "MstChainTalk"
+    },
+    "ChainTalkTexts": {
+      "collection_offset": 331297,
+      "end_exclusive": 488085,
+      "bytes": 156788,
+      "count": 3136,
+      "member_count": 10,
+      "layout": "iiiiiiaiib",
+      "roundtrip_equal": true,
+      "type_candidate": "MstChainTalkText"
+    },
+    "ChainUsers": {
+      "collection_offset": 488085,
+      "end_exclusive": 488492,
+      "bytes": 407,
+      "count": 31,
+      "member_count": 3,
+      "layout": "iii",
+      "roundtrip_equal": true,
+      "type_candidate": "MstChainUser"
+    },
+    "ChallengeTours": {
+      "collection_offset": 488492,
+      "end_exclusive": 488568,
+      "bytes": 76,
+      "count": 8,
+      "member_count": 2,
+      "layout": "ii",
+      "roundtrip_equal": true,
+      "type_candidate": "MstChallengeTour"
+    },
+    "ChallengeTourMissions": {
+      "collection_offset": 488568,
+      "end_exclusive": 490522,
+      "bytes": 1954,
+      "count": 150,
+      "member_count": 3,
+      "layout": "iii",
+      "roundtrip_equal": true,
+      "type_candidate": "MstChallengeTourMission"
+    },
+    "ChallengeTourStages": {
+      "collection_offset": 490522,
+      "end_exclusive": 493406,
+      "bytes": 2884,
+      "count": 320,
+      "member_count": 2,
+      "layout": "ii",
+      "roundtrip_equal": true,
+      "type_candidate": "MstChallengeTourStage"
+    },
+    "CharacterBirthdayAdvs": {
+      "collection_offset": 493406,
+      "end_exclusive": 495874,
+      "bytes": 2468,
+      "count": 88,
+      "member_count": 2,
+      "layout": "is",
+      "roundtrip_equal": true,
+      "type_candidate": "MstCharacterBirthdayAdv"
+    },
+    "CharacterInfos": {
+      "collection_offset": 495874,
+      "end_exclusive": 519367,
+      "bytes": 23493,
+      "count": 42,
+      "member_count": 34,
+      "layout": "iissssisssssssssssssiiifffssssfisi",
+      "roundtrip_equal": true,
+      "type_candidate": "MstCharacterInfo"
+    },
+    "Costumes": {
+      "collection_offset": 519367,
+      "end_exclusive": 683571,
+      "bytes": 164204,
+      "count": 3382,
+      "member_count": 9,
+      "layout": "iiiibqabb",
+      "roundtrip_equal": true,
+      "type_candidate": "MstCostume"
+    },
+    "CostumeDifferents": {
+      "collection_offset": 683571,
+      "end_exclusive": 687121,
+      "bytes": 3550,
+      "count": 394,
+      "member_count": 2,
+      "layout": "ii",
+      "roundtrip_equal": true,
+      "type_candidate": "MstCostumeDifferent"
+    },
+    "CostumeResources": {
+      "collection_offset": 687121,
+      "end_exclusive": 737252,
+      "bytes": 50131,
+      "count": 1617,
+      "member_count": 5,
+      "layout": "isbbi",
+      "roundtrip_equal": true,
+      "type_candidate": "MstCostumeResource"
+    },
+    "CostumeSets": {
+      "collection_offset": 737252,
+      "end_exclusive": 847776,
+      "bytes": 110524,
+      "count": 3260,
+      "member_count": 6,
+      "layout": "iiiaia",
+      "roundtrip_equal": true,
+      "type_candidate": "MstCostumeSet"
+    },
+    "CostumeShopItemGroups": {
+      "collection_offset": 847776,
+      "end_exclusive": 848185,
+      "bytes": 409,
+      "count": 45,
+      "member_count": 2,
+      "layout": "ii",
+      "roundtrip_equal": true,
+      "type_candidate": "MstCostumeShopItemGroup"
+    },
+    "CostumeTags": {
+      "collection_offset": 848185,
+      "end_exclusive": 849137,
+      "bytes": 952,
+      "count": 33,
+      "member_count": 3,
+      "layout": "isi",
+      "roundtrip_equal": true,
+      "type_candidate": "MstCostumeTag"
+    },
+    "CostumeTagCategories": {
+      "collection_offset": 849137,
+      "end_exclusive": 849260,
+      "bytes": 123,
+      "count": 5,
+      "member_count": 2,
+      "layout": "is",
+      "roundtrip_equal": true,
+      "type_candidate": "MstCostumeTagCategory"
+    },
+    "DioramaBackgrounds": {
+      "collection_offset": 849260,
+      "end_exclusive": 849597,
+      "bytes": 337,
+      "count": 9,
+      "member_count": 7,
+      "layout": "iqqifff",
+      "roundtrip_equal": true,
+      "type_candidate": "MstDioramaBackground"
+    },
+    "DioramaBackgroundSituations": {
+      "collection_offset": 849597,
+      "end_exclusive": 850899,
+      "bytes": 1302,
+      "count": 19,
+      "member_count": 9,
+      "layout": "iiiiissfi",
+      "roundtrip_equal": true,
+      "type_candidate": "MstDioramaBackgroundSituation"
+    },
+    "DioramaCharacterSets": {
+      "collection_offset": 850899,
+      "end_exclusive": 851091,
+      "bytes": 192,
+      "count": 8,
+      "member_count": 2,
+      "layout": "ia",
+      "roundtrip_equal": true,
+      "type_candidate": "MstDioramaCharacterSet"
+    },
+    "DioramaCostumeResourceSets": {
+      "collection_offset": 851091,
+      "end_exclusive": 852548,
+      "bytes": 1457,
+      "count": 85,
+      "member_count": 2,
+      "layout": "ia",
+      "roundtrip_equal": true,
+      "type_candidate": "MstDioramaCostumeResourceSet"
+    },
+    "DioramaFaces": {
+      "collection_offset": 852548,
+      "end_exclusive": 852682,
+      "bytes": 134,
+      "count": 10,
+      "member_count": 3,
+      "layout": "iaa",
+      "roundtrip_equal": true,
+      "type_candidate": "MstDioramaFace"
+    },
+    "DioramaPoseVariations": {
+      "collection_offset": 852682,
+      "end_exclusive": 866693,
+      "bytes": 14011,
+      "count": 483,
+      "member_count": 6,
+      "layout": "iiiiiq",
+      "roundtrip_equal": true,
+      "type_candidate": "MstDioramaPoseVariation"
+    },
+    "DioramaSpawnPositions": {
+      "collection_offset": 866693,
+      "end_exclusive": 868524,
+      "bytes": 1831,
+      "count": 87,
+      "member_count": 5,
+      "layout": "iffff",
+      "roundtrip_equal": true,
+      "type_candidate": "MstDioramaSpawnPosition"
+    },
+    "DioramaVoices": {
+      "collection_offset": 868524,
+      "end_exclusive": 870036,
+      "bytes": 1512,
+      "count": 116,
+      "member_count": 3,
+      "layout": "iii",
+      "roundtrip_equal": true,
+      "type_candidate": "MstDioramaVoice"
+    },
+    "DiscussionOptions": {
+      "collection_offset": 870036,
+      "end_exclusive": 871642,
+      "bytes": 1606,
+      "count": 89,
+      "member_count": 5,
+      "layout": "iiibi",
+      "roundtrip_equal": true,
+      "type_candidate": "MstDiscussionOption"
+    },
+    "DressOrderRecipes": {
+      "collection_offset": 871642,
+      "end_exclusive": 872564,
+      "bytes": 922,
+      "count": 27,
+      "member_count": 4,
+      "layout": "iiiS",
+      "roundtrip_equal": true,
+      "type_candidate": "MstDressOrderRecipe"
+    },
+    "DressUpRoomVoices": {
+      "collection_offset": 872564,
+      "end_exclusive": 881368,
+      "bytes": 8804,
+      "count": 352,
+      "member_count": 5,
+      "layout": "iiiiq",
+      "roundtrip_equal": true,
+      "type_candidate": "MstDressUpRoomVoice"
+    },
+    "Episodes": {
+      "collection_offset": 881368,
+      "end_exclusive": 882150,
+      "bytes": 782,
+      "count": 26,
+      "member_count": 4,
+      "layout": "iiia",
+      "roundtrip_equal": true,
+      "type_candidate": "MstEpisode"
+    },
+    "EpisodeEventMissionBanners": {
+      "collection_offset": 882150,
+      "end_exclusive": 882234,
+      "bytes": 84,
+      "count": 16,
+      "member_count": 1,
+      "layout": "i",
+      "roundtrip_equal": true,
+      "type_candidate": "MstEpisodeEventMissionBanner"
+    },
+    "EpisodeZeroStories": {
+      "collection_offset": 882234,
+      "end_exclusive": 895886,
+      "bytes": 13652,
+      "count": 196,
+      "member_count": 11,
+      "layout": "isiiiiaiqib",
+      "roundtrip_equal": true,
+      "type_candidate": "MstEpisodeZeroStory"
+    },
+    "Events": {
+      "collection_offset": 895886,
+      "end_exclusive": 903675,
+      "bytes": 7789,
+      "count": 118,
+      "member_count": 15,
+      "layout": "iiibiqqqbbisiii",
+      "roundtrip_equal": true,
+      "type_candidate": "MstEvent"
+    },
+    "EventAlbums": {
+      "collection_offset": 903675,
+      "end_exclusive": 903719,
+      "bytes": 44,
+      "count": 8,
+      "member_count": 1,
+      "layout": "i",
+      "roundtrip_equal": true,
+      "type_candidate": "MstEventAlbum"
+    },
+    "EventItems": {
+      "collection_offset": 903719,
+      "end_exclusive": 904416,
+      "bytes": 697,
+      "count": 77,
+      "member_count": 2,
+      "layout": "ii",
+      "roundtrip_equal": true,
+      "type_candidate": "MstEventItem"
+    },
+    "EventRankings": {
+      "collection_offset": 904416,
+      "end_exclusive": 912470,
+      "bytes": 8054,
+      "count": 322,
+      "member_count": 6,
+      "layout": "iiiiii",
+      "roundtrip_equal": true,
+      "type_candidate": "MstEventRanking"
+    },
+    "EventSongs": {
+      "collection_offset": 912470,
+      "end_exclusive": 913167,
+      "bytes": 697,
+      "count": 77,
+      "member_count": 2,
+      "layout": "ii",
+      "roundtrip_equal": true,
+      "type_candidate": "MstEventSong"
+    },
+    "EventStories": {
+      "collection_offset": 913167,
+      "end_exclusive": 932615,
+      "bytes": 19448,
+      "count": 340,
+      "member_count": 10,
+      "layout": "iiiiiiaiiq",
+      "roundtrip_equal": true,
+      "type_candidate": "MstEventStory"
+    },
+    "ExchangeProducts": {
+      "collection_offset": 932615,
+      "end_exclusive": 1025201,
+      "bytes": 92586,
+      "count": 2351,
+      "member_count": 4,
+      "layout": "isqq",
+      "roundtrip_equal": true,
+      "type_candidate": "MstExchangeProduct"
+    },
+    "ExchangeProductFilters": {
+      "collection_offset": 1025201,
+      "end_exclusive": 1025250,
+      "bytes": 49,
+      "count": 9,
+      "member_count": 1,
+      "layout": "i",
+      "roundtrip_equal": true,
+      "type_candidate": "MstExchangeProductFilter"
+    },
+    "ExtraStories": {
+      "collection_offset": 1025250,
+      "end_exclusive": 1052721,
+      "bytes": 27471,
+      "count": 295,
+      "member_count": 12,
+      "layout": "iiiisaiqqbqq",
+      "roundtrip_equal": true,
+      "type_candidate": "MstExtraStory"
+    },
+    "ExtraStoryCategories": {
+      "collection_offset": 1052721,
+      "end_exclusive": 1052770,
+      "bytes": 49,
+      "count": 5,
+      "member_count": 2,
+      "layout": "ii",
+      "roundtrip_equal": true,
+      "type_candidate": "MstExtraStoryCategory"
+    },
+    "ExtraStorySubCategories": {
+      "collection_offset": 1052770,
+      "end_exclusive": 1053188,
+      "bytes": 418,
+      "count": 23,
+      "member_count": 5,
+      "layout": "iiiib",
+      "roundtrip_equal": true,
+      "type_candidate": "MstExtraStorySubCategory"
+    },
+    "FavoriteMarks": {
+      "collection_offset": 1053188,
+      "end_exclusive": 1053232,
+      "bytes": 44,
+      "count": 8,
+      "member_count": 1,
+      "layout": "i",
+      "roundtrip_equal": true,
+      "type_candidate": "MstFavoriteMark"
+    },
+    "FavoriteSchedules": {
+      "collection_offset": 1053232,
+      "end_exclusive": 1053535,
+      "bytes": 303,
+      "count": 23,
+      "member_count": 3,
+      "layout": "iii",
+      "roundtrip_equal": true,
+      "type_candidate": "MstFavoriteSchedule"
+    },
+    "FirstProduceIdols": {
+      "collection_offset": 1053535,
+      "end_exclusive": 1055839,
+      "bytes": 2304,
+      "count": 28,
+      "member_count": 5,
+      "layout": "iiisi",
+      "roundtrip_equal": true,
+      "type_candidate": "MstFirstProduceIdol"
+    },
+    "GalleryEtcCategories": {
+      "collection_offset": 1055839,
+      "end_exclusive": 1055861,
+      "bytes": 22,
+      "count": 2,
+      "member_count": 2,
+      "layout": "ii",
+      "roundtrip_equal": true,
+      "type_candidate": "MstGalleryEtcCategory"
+    },
+    "GallerySeasonMovies": {
+      "collection_offset": 1055861,
+      "end_exclusive": 1061477,
+      "bytes": 5616,
+      "count": 58,
+      "member_count": 10,
+      "layout": "iiiiissqbb",
+      "roundtrip_equal": true,
+      "type_candidate": "MstGallerySeasonMovie"
+    },
+    "GashaResources": {
+      "collection_offset": 1061477,
+      "end_exclusive": 1270752,
+      "bytes": 209275,
+      "count": 1230,
+      "member_count": 8,
+      "layout": "sqsiSSSs",
+      "roundtrip_equal": true,
+      "type_candidate": "MstGashaResource"
+    },
+    "GashaTickets": {
+      "collection_offset": 1270752,
+      "end_exclusive": 1279168,
+      "bytes": 8416,
+      "count": 185,
+      "member_count": 2,
+      "layout": "iS",
+      "roundtrip_equal": true,
+      "type_candidate": "MstGashaTicket"
+    },
+    "GiftEventCharacterProfiles": {
+      "collection_offset": 1279168,
+      "end_exclusive": 1279926,
+      "bytes": 758,
+      "count": 58,
+      "member_count": 3,
+      "layout": "iii",
+      "roundtrip_equal": true,
+      "type_candidate": "MstGiftEventCharacterProfile"
+    },
+    "GiftEventRewards": {
+      "collection_offset": 1279926,
+      "end_exclusive": 1298269,
+      "bytes": 18343,
+      "count": 629,
+      "member_count": 4,
+      "layout": "iiis",
+      "roundtrip_equal": true,
+      "type_candidate": "MstGiftEventReward"
+    },
+    "GiftEventTokenRelations": {
+      "collection_offset": 1298269,
+      "end_exclusive": 1298702,
+      "bytes": 433,
+      "count": 33,
+      "member_count": 3,
+      "layout": "iii",
+      "roundtrip_equal": true,
+      "type_candidate": "MstGiftEventTokenRelation"
+    },
+    "Hairstyles": {
+      "collection_offset": 1298702,
+      "end_exclusive": 1400276,
+      "bytes": 101574,
+      "count": 4043,
+      "member_count": 6,
+      "layout": "iiiiab",
+      "roundtrip_equal": true,
+      "type_candidate": "MstHairstyle"
+    },
+    "HairstyleDifferents": {
+      "collection_offset": 1400276,
+      "end_exclusive": 1409082,
+      "bytes": 8806,
+      "count": 978,
+      "member_count": 2,
+      "layout": "ii",
+      "roundtrip_equal": true,
+      "type_candidate": "MstHairstyleDifferent"
+    },
+    "HairstyleResources": {
+      "collection_offset": 1409082,
+      "end_exclusive": 1438581,
+      "bytes": 29499,
+      "count": 1735,
+      "member_count": 4,
+      "layout": "iiii",
+      "roundtrip_equal": true,
+      "type_candidate": "MstHairstyleResource"
+    },
+    "Helps": {
+      "collection_offset": 1438581,
+      "end_exclusive": 1440481,
+      "bytes": 1900,
+      "count": 158,
+      "member_count": 5,
+      "layout": "iibbb",
+      "roundtrip_equal": true,
+      "type_candidate": "MstHelp"
+    },
+    "HelpGroups": {
+      "collection_offset": 1440481,
+      "end_exclusive": 1440910,
+      "bytes": 429,
+      "count": 17,
+      "member_count": 4,
+      "layout": "iiqq",
+      "roundtrip_equal": true,
+      "type_candidate": "MstHelpGroup"
+    },
+    "Idols": {
+      "collection_offset": 1440910,
+      "end_exclusive": 1441265,
+      "bytes": 355,
+      "count": 39,
+      "member_count": 2,
+      "layout": "ii",
+      "roundtrip_equal": true,
+      "type_candidate": "MstIdol"
+    },
+    "IdolAcquisitionTypes": {
+      "collection_offset": 1441265,
+      "end_exclusive": 1441366,
+      "bytes": 101,
+      "count": 4,
+      "member_count": 2,
+      "layout": "is",
+      "roundtrip_equal": true,
+      "type_candidate": "MstIdolAcquisitionType"
+    },
+    "IdolCasualClothesStandingPositions": {
+      "collection_offset": 1441366,
+      "end_exclusive": 1441607,
+      "bytes": 241,
+      "count": 9,
+      "member_count": 2,
+      "layout": "ia",
+      "roundtrip_equal": true,
+      "type_candidate": "MstIdolCasualClothesStandingPosition"
+    },
+    "IdolSkills": {
+      "collection_offset": 1441607,
+      "end_exclusive": 1456437,
+      "bytes": 14830,
+      "count": 706,
+      "member_count": 2,
+      "layout": "ia",
+      "roundtrip_equal": true,
+      "type_candidate": "MstIdolSkill"
+    },
+    "IdolSkillEffects": {
+      "collection_offset": 1456437,
+      "end_exclusive": 1643523,
+      "bytes": 187086,
+      "count": 3530,
+      "member_count": 10,
+      "layout": "iiiiiiaiii",
+      "roundtrip_equal": true,
+      "type_candidate": "MstIdolSkillEffect"
+    },
+    "IdolSkillLevelUpRecipes": {
+      "collection_offset": 1643523,
+      "end_exclusive": 1643738,
+      "bytes": 215,
+      "count": 4,
+      "member_count": 3,
+      "layout": "iSi",
+      "roundtrip_equal": true,
+      "type_candidate": "MstIdolSkillLevelUpRecipe"
+    },
+    "IdolStandingPositions": {
+      "collection_offset": 1643738,
+      "end_exclusive": 1643979,
+      "bytes": 241,
+      "count": 9,
+      "member_count": 2,
+      "layout": "ia",
+      "roundtrip_equal": true,
+      "type_candidate": "MstIdolStandingPosition"
+    },
+    "IdolStories": {
+      "collection_offset": 1643979,
+      "end_exclusive": 1647017,
+      "bytes": 3038,
+      "count": 82,
+      "member_count": 7,
+      "layout": "iiiiaiq",
+      "roundtrip_equal": true,
+      "type_candidate": "MstIdolStory"
+    },
+    "ItemPacks": {
+      "collection_offset": 1647017,
+      "end_exclusive": 1708235,
+      "bytes": 61218,
+      "count": 319,
+      "member_count": 2,
+      "layout": "iS",
+      "roundtrip_equal": true,
+      "type_candidate": "MstItemPack"
+    },
+    "ItemProviders": {
+      "collection_offset": 1708235,
+      "end_exclusive": 1710832,
+      "bytes": 2597,
+      "count": 94,
+      "member_count": 4,
+      "layout": "isis",
+      "roundtrip_equal": true,
+      "type_candidate": "MstItemProvider"
+    },
+    "Letters": {
+      "collection_offset": 1710832,
+      "end_exclusive": 1711588,
+      "bytes": 756,
+      "count": 16,
+      "member_count": 5,
+      "layout": "iiisq",
+      "roundtrip_equal": true,
+      "type_candidate": "MstLetter"
+    },
+    "LetterGroups": {
+      "collection_offset": 1711588,
+      "end_exclusive": 1711660,
+      "bytes": 72,
+      "count": 2,
+      "member_count": 2,
+      "layout": "is",
+      "roundtrip_equal": true,
+      "type_candidate": "MstLetterGroup"
+    },
+    "LightcolorOverwrites": {
+      "collection_offset": 1711660,
+      "end_exclusive": 1712448,
+      "bytes": 788,
+      "count": 28,
+      "member_count": 4,
+      "layout": "iiis",
+      "roundtrip_equal": true,
+      "type_candidate": "MstLightcolorOverwrite"
+    },
+    "LiveCenterEffects": {
+      "collection_offset": 1712448,
+      "end_exclusive": 1713252,
+      "bytes": 804,
+      "count": 48,
+      "member_count": 2,
+      "layout": "ia",
+      "roundtrip_equal": true,
+      "type_candidate": "MstLiveCenterEffect"
+    },
+    "LiveCenterEffectDetails": {
+      "collection_offset": 1713252,
+      "end_exclusive": 1714650,
+      "bytes": 1398,
+      "count": 58,
+      "member_count": 5,
+      "layout": "iiiia",
+      "roundtrip_equal": true,
+      "type_candidate": "MstLiveCenterEffectDetail"
+    },
+    "LiveComboRankRewards": {
+      "collection_offset": 1714650,
+      "end_exclusive": 1715363,
+      "bytes": 713,
+      "count": 25,
+      "member_count": 3,
+      "layout": "iiS",
+      "roundtrip_equal": true,
+      "type_candidate": "MstLiveComboRankReward"
+    },
+    "LiveComboRankTargets": {
+      "collection_offset": 1715363,
+      "end_exclusive": 1741467,
+      "bytes": 26104,
+      "count": 900,
+      "member_count": 7,
+      "layout": "iiiiiii",
+      "roundtrip_equal": true,
+      "type_candidate": "MstLiveComboRankTarget"
+    },
+    "LiveCutScenes": {
+      "collection_offset": 1741467,
+      "end_exclusive": 1743699,
+      "bytes": 2232,
+      "count": 52,
+      "member_count": 8,
+      "layout": "iiisisbb",
+      "roundtrip_equal": true,
+      "type_candidate": "MstLiveCutScene"
+    },
+    "LiveCutSceneCostumes": {
+      "collection_offset": 1743699,
+      "end_exclusive": 1755457,
+      "bytes": 11758,
+      "count": 1306,
+      "member_count": 2,
+      "layout": "ii",
+      "roundtrip_equal": true,
+      "type_candidate": "MstLiveCutSceneCostume"
+    },
+    "LiveEventBonuses": {
+      "collection_offset": 1755457,
+      "end_exclusive": 1767772,
+      "bytes": 12315,
+      "count": 947,
+      "member_count": 3,
+      "layout": "iii",
+      "roundtrip_equal": true,
+      "type_candidate": "MstLiveEventBonus"
+    },
+    "LiveScoreRankRewards": {
+      "collection_offset": 1767772,
+      "end_exclusive": 1768485,
+      "bytes": 713,
+      "count": 25,
+      "member_count": 3,
+      "layout": "iiS",
+      "roundtrip_equal": true,
+      "type_candidate": "MstLiveScoreRankReward"
+    },
+    "LiveSkills": {
+      "collection_offset": 1768485,
+      "end_exclusive": 1768585,
+      "bytes": 100,
+      "count": 16,
+      "member_count": 2,
+      "layout": "ib",
+      "roundtrip_equal": true,
+      "type_candidate": "MstLiveSkill"
+    },
+    "LiveSkillDetails": {
+      "collection_offset": 1768585,
+      "end_exclusive": 1770996,
+      "bytes": 2411,
+      "count": 83,
+      "member_count": 7,
+      "layout": "iiiiiii",
+      "roundtrip_equal": true,
+      "type_candidate": "MstLiveSkillDetail"
+    },
+    "LiveSkillEffectTypes": {
+      "collection_offset": 1770996,
+      "end_exclusive": 1771872,
+      "bytes": 876,
+      "count": 11,
+      "member_count": 11,
+      "layout": "isisisisisi",
+      "roundtrip_equal": true,
+      "type_candidate": "MstLiveSkillEffectType"
+    },
+    "LiveSkillLevels": {
+      "collection_offset": 1771872,
+      "end_exclusive": 1773696,
+      "bytes": 1824,
+      "count": 80,
+      "member_count": 4,
+      "layout": "iiia",
+      "roundtrip_equal": true,
+      "type_candidate": "MstLiveSkillLevel"
+    },
+    "LiveSupportEffects": {
+      "collection_offset": 1773696,
+      "end_exclusive": 1774981,
+      "bytes": 1285,
+      "count": 77,
+      "member_count": 2,
+      "layout": "ia",
+      "roundtrip_equal": true,
+      "type_candidate": "MstLiveSupportEffect"
+    },
+    "LiveSupportEffectDetails": {
+      "collection_offset": 1774981,
+      "end_exclusive": 1778689,
+      "bytes": 3708,
+      "count": 84,
+      "member_count": 5,
+      "layout": "iiiaa",
+      "roundtrip_equal": true,
+      "type_candidate": "MstLiveSupportEffectDetail"
+    },
+    "LiveSupportEffectTypes": {
+      "collection_offset": 1778689,
+      "end_exclusive": 1778925,
+      "bytes": 236,
+      "count": 12,
+      "member_count": 5,
+      "layout": "ibbia",
+      "roundtrip_equal": true,
+      "type_candidate": "MstLiveSupportEffectType"
+    },
+    "LiveTotalHighScoreRateRewards": {
+      "collection_offset": 1778925,
+      "end_exclusive": 1783098,
+      "bytes": 4173,
+      "count": 61,
+      "member_count": 5,
+      "layout": "iiiiS",
+      "roundtrip_equal": true,
+      "type_candidate": "MstLiveTotalHighScoreRateReward"
+    },
+    "LiveTotalTechnicalRateRewards": {
+      "collection_offset": 1783098,
+      "end_exclusive": 1787515,
+      "bytes": 4417,
+      "count": 61,
+      "member_count": 6,
+      "layout": "iiifSi",
+      "roundtrip_equal": true,
+      "type_candidate": "MstLiveTotalTechnicalRateReward"
+    },
+    "LiveUnitRankingCategories": {
+      "collection_offset": 1787515,
+      "end_exclusive": 1787569,
+      "bytes": 54,
+      "count": 10,
+      "member_count": 1,
+      "layout": "i",
+      "roundtrip_equal": true,
+      "type_candidate": "MstLiveUnitRankingCategory"
+    },
+    "LoginBonuses": {
+      "collection_offset": 1787569,
+      "end_exclusive": 1788716,
+      "bytes": 1147,
+      "count": 127,
+      "member_count": 2,
+      "layout": "ii",
+      "roundtrip_equal": true,
+      "type_candidate": "MstLoginBonus"
+    },
+    "LoginBonusCostumeSets": {
+      "collection_offset": 1788716,
+      "end_exclusive": 1789645,
+      "bytes": 929,
+      "count": 37,
+      "member_count": 4,
+      "layout": "iiqq",
+      "roundtrip_equal": true,
+      "type_candidate": "MstLoginBonusCostumeSet"
+    },
+    "LoginBonusPasses": {
+      "collection_offset": 1789645,
+      "end_exclusive": 1790372,
+      "bytes": 727,
+      "count": 10,
+      "member_count": 4,
+      "layout": "isii",
+      "roundtrip_equal": true,
+      "type_candidate": "MstLoginBonusPass"
+    },
+    "MainStories": {
+      "collection_offset": 1790372,
+      "end_exclusive": 1791960,
+      "bytes": 1588,
+      "count": 40,
+      "member_count": 6,
+      "layout": "iiiiaq",
+      "roundtrip_equal": true,
+      "type_candidate": "MstMainStory"
+    },
+    "MainStoryChapters": {
+      "collection_offset": 1791960,
+      "end_exclusive": 1792068,
+      "bytes": 108,
+      "count": 8,
+      "member_count": 3,
+      "layout": "iii",
+      "roundtrip_equal": true,
+      "type_candidate": "MstMainStoryChapter"
+    },
+    "McsIdolOrders": {
+      "collection_offset": 1792068,
+      "end_exclusive": 1793104,
+      "bytes": 1036,
+      "count": 24,
+      "member_count": 2,
+      "layout": "sa",
+      "roundtrip_equal": true,
+      "type_candidate": "MstMcsIdolOrder"
+    },
+    "MissionGroups": {
+      "collection_offset": 1793104,
+      "end_exclusive": 1798658,
+      "bytes": 5554,
+      "count": 222,
+      "member_count": 4,
+      "layout": "iiqq",
+      "roundtrip_equal": true,
+      "type_candidate": "MstMissionGroup"
+    },
+    "MissionReminds": {
+      "collection_offset": 1798658,
+      "end_exclusive": 1798746,
+      "bytes": 88,
+      "count": 4,
+      "member_count": 5,
+      "layout": "iiiii",
+      "roundtrip_equal": true,
+      "type_candidate": "MstMissionRemind"
+    },
+    "NcsIdolOrders": {
+      "collection_offset": 1798746,
+      "end_exclusive": 1799782,
+      "bytes": 1036,
+      "count": 24,
+      "member_count": 2,
+      "layout": "sa",
+      "roundtrip_equal": true,
+      "type_candidate": "MstNcsIdolOrder"
+    },
+    "Notebooks": {
+      "collection_offset": 1799782,
+      "end_exclusive": 1799828,
+      "bytes": 46,
+      "count": 2,
+      "member_count": 4,
+      "layout": "iiiq",
+      "roundtrip_equal": true,
+      "type_candidate": "MstNotebook"
+    },
+    "OutgameVoiceMotions": {
+      "collection_offset": 1799828,
+      "end_exclusive": 1911268,
+      "bytes": 111440,
+      "count": 4286,
+      "member_count": 7,
+      "layout": "iiiiibi",
+      "roundtrip_equal": true,
+      "type_candidate": "MstOutgameVoiceMotion"
+    },
+    "PcsIdolOrders": {
+      "collection_offset": 1911268,
+      "end_exclusive": 1912304,
+      "bytes": 1036,
+      "count": 24,
+      "member_count": 2,
+      "layout": "sa",
+      "roundtrip_equal": true,
+      "type_candidate": "MstPcsIdolOrder"
+    },
+    "PhoneCalls": {
+      "collection_offset": 1912304,
+      "end_exclusive": 1925244,
+      "bytes": 12940,
+      "count": 588,
+      "member_count": 6,
+      "layout": "iiiiib",
+      "roundtrip_equal": true,
+      "type_candidate": "MstPhoneCall"
+    },
+    "PhoneCallTexts": {
+      "collection_offset": 1925244,
+      "end_exclusive": 2070248,
+      "bytes": 145004,
+      "count": 5800,
+      "member_count": 6,
+      "layout": "iiiiii",
+      "roundtrip_equal": true,
+      "type_candidate": "MstPhoneCallText"
+    },
+    "PhoneGroups": {
+      "collection_offset": 2070248,
+      "end_exclusive": 2070402,
+      "bytes": 154,
+      "count": 30,
+      "member_count": 1,
+      "layout": "i",
+      "roundtrip_equal": true,
+      "type_candidate": "MstPhoneGroup"
+    },
+    "PhoneUsers": {
+      "collection_offset": 2070402,
+      "end_exclusive": 2070685,
+      "bytes": 283,
+      "count": 31,
+      "member_count": 2,
+      "layout": "ii",
+      "roundtrip_equal": true,
+      "type_candidate": "MstPhoneUser"
+    },
+    "PhotoStudioShopItemGroups": {
+      "collection_offset": 2070685,
+      "end_exclusive": 2070725,
+      "bytes": 40,
+      "count": 4,
+      "member_count": 2,
+      "layout": "ii",
+      "roundtrip_equal": true,
+      "type_candidate": "MstPhotoStudioShopItemGroup"
+    },
+    "PhotoStudioShopItemGroupBelongings": {
+      "collection_offset": 2070725,
+      "end_exclusive": 2070846,
+      "bytes": 121,
+      "count": 13,
+      "member_count": 2,
+      "layout": "ii",
+      "roundtrip_equal": true,
+      "type_candidate": "MstPhotoStudioShopItemGroupBelonging"
+    },
+    "PotentialSupportSkills": {
+      "collection_offset": 2070846,
+      "end_exclusive": 2076326,
+      "bytes": 5480,
+      "count": 148,
+      "member_count": 7,
+      "layout": "iiaiiii",
+      "roundtrip_equal": true,
+      "type_candidate": "MstPotentialSupportSkill"
+    },
+    "ProduceActionEffects": {
+      "collection_offset": 2076326,
+      "end_exclusive": 2385796,
+      "bytes": 309470,
+      "count": 4421,
+      "member_count": 13,
+      "layout": "iiaiiiibiiiai",
+      "roundtrip_equal": true,
+      "type_candidate": "MstProduceActionEffect"
+    },
+    "ProduceCardContentGroups": {
+      "collection_offset": 2385796,
+      "end_exclusive": 2391299,
+      "bytes": 5503,
+      "count": 423,
+      "member_count": 3,
+      "layout": "iii",
+      "roundtrip_equal": true,
+      "type_candidate": "MstProduceCardContentGroup"
+    },
+    "ProduceIdols": {
+      "collection_offset": 2391299,
+      "end_exclusive": 2535443,
+      "bytes": 144144,
+      "count": 870,
+      "member_count": 30,
+      "layout": "iiiiiiiiiiiiiiiiiiaaiiaaqsiiii",
+      "roundtrip_equal": true,
+      "type_candidate": "MstProduceIdol"
+    },
+    "ProduceIdolEvents": {
+      "collection_offset": 2535443,
+      "end_exclusive": 2617623,
+      "bytes": 82180,
+      "count": 1284,
+      "member_count": 9,
+      "layout": "iisiaiiqi",
+      "roundtrip_equal": true,
+      "type_candidate": "MstProduceIdolEvent"
+    },
+    "ProduceIdolEvolutionLevels": {
+      "collection_offset": 2617623,
+      "end_exclusive": 2617672,
+      "bytes": 49,
+      "count": 5,
+      "member_count": 2,
+      "layout": "ii",
+      "roundtrip_equal": true,
+      "type_candidate": "MstProduceIdolEvolutionLevel"
+    },
+    "ProduceIdolEvolutionRecipes": {
+      "collection_offset": 2617672,
+      "end_exclusive": 2620925,
+      "bytes": 3253,
+      "count": 36,
+      "member_count": 5,
+      "layout": "iiiSi",
+      "roundtrip_equal": true,
+      "type_candidate": "MstProduceIdolEvolutionRecipe"
+    },
+    "ProduceIdolLevelExps": {
+      "collection_offset": 2620925,
+      "end_exclusive": 2621649,
+      "bytes": 724,
+      "count": 80,
+      "member_count": 2,
+      "layout": "ii",
+      "roundtrip_equal": true,
+      "type_candidate": "MstProduceIdolLevelExp"
+    },
+    "ProduceIdolLevelRewards": {
+      "collection_offset": 2621649,
+      "end_exclusive": 2664239,
+      "bytes": 42590,
+      "count": 1284,
+      "member_count": 4,
+      "layout": "iiiS",
+      "roundtrip_equal": true,
+      "type_candidate": "MstProduceIdolLevelReward"
+    },
+    "ProduceIdolLimitBreakRecipes": {
+      "collection_offset": 2664239,
+      "end_exclusive": 2664295,
+      "bytes": 56,
+      "count": 4,
+      "member_count": 3,
+      "layout": "iii",
+      "roundtrip_equal": true,
+      "type_candidate": "MstProduceIdolLimitBreakRecipe"
+    },
+    "ProduceIdolPersonalLimitBreakRewards": {
+      "collection_offset": 2664295,
+      "end_exclusive": 2666693,
+      "bytes": 2398,
+      "count": 57,
+      "member_count": 4,
+      "layout": "iiSq",
+      "roundtrip_equal": true,
+      "type_candidate": "MstProduceIdolPersonalLimitBreakReward"
+    },
+    "ProduceIdolReleaseCostumeSets": {
+      "collection_offset": 2666693,
+      "end_exclusive": 2681447,
+      "bytes": 14754,
+      "count": 590,
+      "member_count": 5,
+      "layout": "iiiiq",
+      "roundtrip_equal": true,
+      "type_candidate": "MstProduceIdolReleaseCostumeSet"
+    },
+    "ProduceMainIdolScenarios": {
+      "collection_offset": 2681447,
+      "end_exclusive": 2702675,
+      "bytes": 21228,
+      "count": 336,
+      "member_count": 9,
+      "layout": "iiiiiSSqi",
+      "roundtrip_equal": true,
+      "type_candidate": "MstProduceMainIdolScenario"
+    },
+    "ProduceMainScenarios": {
+      "collection_offset": 2702675,
+      "end_exclusive": 2712828,
+      "bytes": 10153,
+      "count": 192,
+      "member_count": 6,
+      "layout": "iiiiSi",
+      "roundtrip_equal": true,
+      "type_candidate": "MstProduceMainScenario"
+    },
+    "ProducePassiveEffects": {
+      "collection_offset": 2712828,
+      "end_exclusive": 2793107,
+      "bytes": 80279,
+      "count": 3211,
+      "member_count": 3,
+      "layout": "iia",
+      "roundtrip_equal": true,
+      "type_candidate": "MstProducePassiveEffect"
+    },
+    "ProducePromotionBanners": {
+      "collection_offset": 2793107,
+      "end_exclusive": 2793253,
+      "bytes": 146,
+      "count": 1,
+      "member_count": 6,
+      "layout": "isisqq",
+      "roundtrip_equal": true,
+      "type_candidate": "MstProducePromotionBanner"
+    },
+    "ProduceUniqueCutScenes": {
+      "collection_offset": 2793253,
+      "end_exclusive": 2794115,
+      "bytes": 862,
+      "count": 26,
+      "member_count": 2,
+      "layout": "is",
+      "roundtrip_equal": true,
+      "type_candidate": "MstProduceUniqueCutScene"
+    },
+    "ProductTypes": {
+      "collection_offset": 2794115,
+      "end_exclusive": 2795258,
+      "bytes": 1143,
+      "count": 67,
+      "member_count": 7,
+      "layout": "ibbbbii",
+      "roundtrip_equal": true,
+      "type_candidate": "MstProductType"
+    },
+    "RecoveryDrinks": {
+      "collection_offset": 2795258,
+      "end_exclusive": 2797336,
+      "bytes": 2078,
+      "count": 122,
+      "member_count": 4,
+      "layout": "iiii",
+      "roundtrip_equal": true,
+      "type_candidate": "MstRecoveryDrink"
+    },
+    "RunwayBgms": {
+      "collection_offset": 2797336,
+      "end_exclusive": 2801341,
+      "bytes": 4005,
+      "count": 93,
+      "member_count": 6,
+      "layout": "iiisib",
+      "roundtrip_equal": true,
+      "type_candidate": "MstRunwayBgm"
+    },
+    "RunwayFilters": {
+      "collection_offset": 2801341,
+      "end_exclusive": 2802510,
+      "bytes": 1169,
+      "count": 34,
+      "member_count": 7,
+      "layout": "iisiibb",
+      "roundtrip_equal": true,
+      "type_candidate": "MstRunwayFilter"
+    },
+    "RunwayFilterCategories": {
+      "collection_offset": 2802510,
+      "end_exclusive": 2802589,
+      "bytes": 79,
+      "count": 4,
+      "member_count": 2,
+      "layout": "is",
+      "roundtrip_equal": true,
+      "type_candidate": "MstRunwayFilterCategory"
+    },
+    "RunwayMotions": {
+      "collection_offset": 2802589,
+      "end_exclusive": 2802823,
+      "bytes": 234,
+      "count": 7,
+      "member_count": 8,
+      "layout": "iiiisbbb",
+      "roundtrip_equal": true,
+      "type_candidate": "MstRunwayMotion"
+    },
+    "RunwayMotionCategories": {
+      "collection_offset": 2802823,
+      "end_exclusive": 2802861,
+      "bytes": 38,
+      "count": 2,
+      "member_count": 2,
+      "layout": "is",
+      "roundtrip_equal": true,
+      "type_candidate": "MstRunwayMotionCategory"
+    },
+    "RunwayMotionConditions": {
+      "collection_offset": 2802861,
+      "end_exclusive": 2802874,
+      "bytes": 13,
+      "count": 1,
+      "member_count": 2,
+      "layout": "ii",
+      "roundtrip_equal": true,
+      "type_candidate": "MstRunwayMotionCondition"
+    },
+    "RunwayScenes": {
+      "collection_offset": 2802874,
+      "end_exclusive": 2802979,
+      "bytes": 105,
+      "count": 3,
+      "member_count": 5,
+      "layout": "iisbb",
+      "roundtrip_equal": true,
+      "type_candidate": "MstRunwayScene"
+    },
+    "RunwayStages": {
+      "collection_offset": 2802979,
+      "end_exclusive": 2803045,
+      "bytes": 66,
+      "count": 2,
+      "member_count": 4,
+      "layout": "isii",
+      "roundtrip_equal": true,
+      "type_candidate": "MstRunwayStage"
+    },
+    "ScheduleTypes": {
+      "collection_offset": 2803045,
+      "end_exclusive": 2803202,
+      "bytes": 157,
+      "count": 17,
+      "member_count": 2,
+      "layout": "ii",
+      "roundtrip_equal": true,
+      "type_candidate": "MstScheduleType"
+    },
+    "SeasonMissions": {
+      "collection_offset": 2803202,
+      "end_exclusive": 2803391,
+      "bytes": 189,
+      "count": 37,
+      "member_count": 1,
+      "layout": "i",
+      "roundtrip_equal": true,
+      "type_candidate": "MstSeasonMission"
+    },
+    "SelectionTicketProducts": {
+      "collection_offset": 2803391,
+      "end_exclusive": 2873325,
+      "bytes": 69934,
+      "count": 7770,
+      "member_count": 2,
+      "layout": "ii",
+      "roundtrip_equal": true,
+      "type_candidate": "MstSelectionTicketProduct"
+    },
+    "ShinyCompetitions": {
+      "collection_offset": 2873325,
+      "end_exclusive": 2874274,
+      "bytes": 949,
+      "count": 21,
+      "member_count": 6,
+      "layout": "iqqqqq",
+      "roundtrip_equal": true,
+      "type_candidate": "MstShinyCompetition"
+    },
+    "ShinyCompetitionIdols": {
+      "collection_offset": 2874274,
+      "end_exclusive": 2876318,
+      "bytes": 2044,
+      "count": 120,
+      "member_count": 4,
+      "layout": "iiii",
+      "roundtrip_equal": true,
+      "type_candidate": "MstShinyCompetitionIdol"
+    },
+    "ShinyCompetitionProduceBonuses": {
+      "collection_offset": 2876318,
+      "end_exclusive": 2878668,
+      "bytes": 2350,
+      "count": 138,
+      "member_count": 4,
+      "layout": "iiii",
+      "roundtrip_equal": true,
+      "type_candidate": "MstShinyCompetitionProduceBonus"
+    },
+    "ShinyCompetitionProduceBonusConditions": {
+      "collection_offset": 2878668,
+      "end_exclusive": 2880958,
+      "bytes": 2290,
+      "count": 105,
+      "member_count": 4,
+      "layout": "ibia",
+      "roundtrip_equal": true,
+      "type_candidate": "MstShinyCompetitionProduceBonusCondition"
+    },
+    "ShinyCompetitionRankings": {
+      "collection_offset": 2880958,
+      "end_exclusive": 2883359,
+      "bytes": 2401,
+      "count": 141,
+      "member_count": 4,
+      "layout": "iiii",
+      "roundtrip_equal": true,
+      "type_candidate": "MstShinyCompetitionRanking"
+    },
+    "SkillBufferDisplays": {
+      "collection_offset": 2883359,
+      "end_exclusive": 2890265,
+      "bytes": 6906,
+      "count": 406,
+      "member_count": 4,
+      "layout": "iiii",
+      "roundtrip_equal": true,
+      "type_candidate": "MstSkillBufferDisplay"
+    },
+    "Songs": {
+      "collection_offset": 2890265,
+      "end_exclusive": 2919081,
+      "bytes": 28816,
+      "count": 193,
+      "member_count": 23,
+      "layout": "isiiiibbSbbbbbbibisqqqi",
+      "roundtrip_equal": true,
+      "type_candidate": "MstSong"
+    },
+    "SongDifficultyLevels": {
+      "collection_offset": 2919081,
+      "end_exclusive": 2937985,
+      "bytes": 18904,
+      "count": 900,
+      "member_count": 5,
+      "layout": "iiiii",
+      "roundtrip_equal": true,
+      "type_candidate": "MstSongDifficultyLevel"
+    },
+    "SongOverrideOnStageIdolCounts": {
+      "collection_offset": 2937985,
+      "end_exclusive": 2938061,
+      "bytes": 76,
+      "count": 8,
+      "member_count": 2,
+      "layout": "ii",
+      "roundtrip_equal": true,
+      "type_candidate": "MstSongOverrideOnStageIdolCount"
+    },
+    "SongOverwriteInfos": {
+      "collection_offset": 2938061,
+      "end_exclusive": 2938382,
+      "bytes": 321,
+      "count": 2,
+      "member_count": 2,
+      "layout": "is",
+      "roundtrip_equal": true,
+      "type_candidate": "MstSongOverwriteInfo"
+    },
+    "SongPartsCharacters": {
+      "collection_offset": 2938382,
+      "end_exclusive": 2938580,
+      "bytes": 198,
+      "count": 2,
+      "member_count": 2,
+      "layout": "ia",
+      "roundtrip_equal": true,
+      "type_candidate": "MstSongPartsCharacter"
+    },
+    "SongPositionExamples": {
+      "collection_offset": 2938580,
+      "end_exclusive": 2939896,
+      "bytes": 1316,
+      "count": 32,
+      "member_count": 2,
+      "layout": "ia",
+      "roundtrip_equal": true,
+      "type_candidate": "MstSongPositionExample"
+    },
+    "SongSpecialStartVoices": {
+      "collection_offset": 2939896,
+      "end_exclusive": 2939950,
+      "bytes": 54,
+      "count": 2,
+      "member_count": 3,
+      "layout": "iai",
+      "roundtrip_equal": true,
+      "type_candidate": "MstSongSpecialStartVoice"
+    },
+    "SongTypes": {
+      "collection_offset": 2939950,
+      "end_exclusive": 2940062,
+      "bytes": 112,
+      "count": 12,
+      "member_count": 2,
+      "layout": "ii",
+      "roundtrip_equal": true,
+      "type_candidate": "MstSongType"
+    },
+    "StarGrowths": {
+      "collection_offset": 2940062,
+      "end_exclusive": 2940507,
+      "bytes": 445,
+      "count": 9,
+      "member_count": 3,
+      "layout": "isa",
+      "roundtrip_equal": true,
+      "type_candidate": "MstStarGrowth"
+    },
+    "StoryReadCountRewards": {
+      "collection_offset": 2940507,
+      "end_exclusive": 2941919,
+      "bytes": 1412,
+      "count": 42,
+      "member_count": 4,
+      "layout": "iiiS",
+      "roundtrip_equal": true,
+      "type_candidate": "MstStoryReadCountReward"
+    },
+    "StreamPrograms": {
+      "collection_offset": 2941919,
+      "end_exclusive": 2943204,
+      "bytes": 1285,
+      "count": 61,
+      "member_count": 5,
+      "layout": "iiiii",
+      "roundtrip_equal": true,
+      "type_candidate": "MstStreamProgram"
+    },
+    "SubSeasonOpeningAdvOptions": {
+      "collection_offset": 2943204,
+      "end_exclusive": 2944528,
+      "bytes": 1324,
+      "count": 30,
+      "member_count": 6,
+      "layout": "siiiii",
+      "roundtrip_equal": true,
+      "type_candidate": "MstSubSeasonOpeningAdvOption"
+    },
+    "SupportCharacters": {
+      "collection_offset": 2944528,
+      "end_exclusive": 3005714,
+      "bytes": 61186,
+      "count": 297,
+      "member_count": 20,
+      "layout": "iiiiiaaaqsiiiiiiiiii",
+      "roundtrip_equal": true,
+      "type_candidate": "MstSupportCharacter"
+    },
+    "SupportCharacterEvents": {
+      "collection_offset": 3005714,
+      "end_exclusive": 3086206,
+      "bytes": 80492,
+      "count": 1100,
+      "member_count": 12,
+      "layout": "iisiaiiiqbib",
+      "roundtrip_equal": true,
+      "type_candidate": "MstSupportCharacterEvent"
+    },
+    "SupportCharacterLevelExps": {
+      "collection_offset": 3086206,
+      "end_exclusive": 3088940,
+      "bytes": 2734,
+      "count": 210,
+      "member_count": 3,
+      "layout": "iii",
+      "roundtrip_equal": true,
+      "type_candidate": "MstSupportCharacterLevelExp"
+    },
+    "SupportCharacterLevelRewards": {
+      "collection_offset": 3088940,
+      "end_exclusive": 3113920,
+      "bytes": 24980,
+      "count": 759,
+      "member_count": 4,
+      "layout": "iiiS",
+      "roundtrip_equal": true,
+      "type_candidate": "MstSupportCharacterLevelReward"
+    },
+    "SupportCharacterLimitBreakBonuses": {
+      "collection_offset": 3113920,
+      "end_exclusive": 3114179,
+      "bytes": 259,
+      "count": 15,
+      "member_count": 4,
+      "layout": "iiii",
+      "roundtrip_equal": true,
+      "type_candidate": "MstSupportCharacterLimitBreakBonus"
+    },
+    "SupportCharacterLimitBreakRecipes": {
+      "collection_offset": 3114179,
+      "end_exclusive": 3114387,
+      "bytes": 208,
+      "count": 12,
+      "member_count": 4,
+      "layout": "iiii",
+      "roundtrip_equal": true,
+      "type_candidate": "MstSupportCharacterLimitBreakRecipe"
+    },
+    "SupportEffects": {
+      "collection_offset": 3114387,
+      "end_exclusive": 3278523,
+      "bytes": 164136,
+      "count": 4436,
+      "member_count": 6,
+      "layout": "iiaiii",
+      "roundtrip_equal": true,
+      "type_candidate": "MstSupportEffect"
+    },
+    "TechnicalRankRewards": {
+      "collection_offset": 3278523,
+      "end_exclusive": 3294637,
+      "bytes": 16114,
+      "count": 198,
+      "member_count": 3,
+      "layout": "iiS",
+      "roundtrip_equal": true,
+      "type_candidate": "MstTechnicalRankReward"
+    },
+    "TechnicalRankTargets": {
+      "collection_offset": 3294637,
+      "end_exclusive": 3294740,
+      "bytes": 103,
+      "count": 11,
+      "member_count": 2,
+      "layout": "ii",
+      "roundtrip_equal": true,
+      "type_candidate": "MstTechnicalRankTarget"
+    },
+    "Tipses": {
+      "collection_offset": 3294740,
+      "end_exclusive": 3295056,
+      "bytes": 316,
+      "count": 24,
+      "member_count": 3,
+      "layout": "iii",
+      "roundtrip_equal": true,
+      "type_candidate": "MstTips"
+    },
+    "TipsCategories": {
+      "collection_offset": 3295056,
+      "end_exclusive": 3295140,
+      "bytes": 84,
+      "count": 4,
+      "member_count": 2,
+      "layout": "is",
+      "roundtrip_equal": true,
+      "type_candidate": "MstTipsCategory"
+    },
+    "TitleBackgrounds": {
+      "collection_offset": 3295140,
+      "end_exclusive": 3295363,
+      "bytes": 223,
+      "count": 2,
+      "member_count": 8,
+      "layout": "isssssqq",
+      "roundtrip_equal": true,
+      "type_candidate": "MstTitleBackground"
+    },
+    "TrainingMissions": {
+      "collection_offset": 3295363,
+      "end_exclusive": 3295380,
+      "bytes": 17,
+      "count": 1,
+      "member_count": 2,
+      "layout": "iq",
+      "roundtrip_equal": true,
+      "type_candidate": "MstTrainingMission"
+    },
+    "TrainingTickets": {
+      "collection_offset": 3295380,
+      "end_exclusive": 3295423,
+      "bytes": 43,
+      "count": 3,
+      "member_count": 3,
+      "layout": "iii",
+      "roundtrip_equal": true,
+      "type_candidate": "MstTrainingTicket"
+    },
+    "Tutorials": {
+      "collection_offset": 3295423,
+      "end_exclusive": 3295571,
+      "bytes": 148,
+      "count": 16,
+      "member_count": 2,
+      "layout": "ii",
+      "roundtrip_equal": true,
+      "type_candidate": "MstTutorial"
+    },
+    "TwestaArticles": {
+      "collection_offset": 3295571,
+      "end_exclusive": 3299839,
+      "bytes": 4268,
+      "count": 328,
+      "member_count": 3,
+      "layout": "iii",
+      "roundtrip_equal": true,
+      "type_candidate": "MstTwestaArticle"
+    },
+    "TwestaComments": {
+      "collection_offset": 3299839,
+      "end_exclusive": 3302323,
+      "bytes": 2484,
+      "count": 496,
+      "member_count": 1,
+      "layout": "i",
+      "roundtrip_equal": true,
+      "type_candidate": "MstTwestaComment"
+    },
+    "TwestaUsers": {
+      "collection_offset": 3302323,
+      "end_exclusive": 3302472,
+      "bytes": 149,
+      "count": 29,
+      "member_count": 1,
+      "layout": "i",
+      "roundtrip_equal": true,
+      "type_candidate": "MstTwestaUser"
+    },
+    "Units": {
+      "collection_offset": 3302472,
+      "end_exclusive": 3302716,
+      "bytes": 244,
+      "count": 10,
+      "member_count": 3,
+      "layout": "isi",
+      "roundtrip_equal": true,
+      "type_candidate": "MstUnit"
+    },
+    "VoiceProducts": {
+      "collection_offset": 3302716,
+      "end_exclusive": 3303242,
+      "bytes": 526,
+      "count": 58,
+      "member_count": 2,
+      "layout": "ii",
+      "roundtrip_equal": true,
+      "type_candidate": "MstVoiceProduct"
+    },
+    "VoiceProductFirstPlayRewards": {
+      "collection_offset": 3303242,
+      "end_exclusive": 3304638,
+      "bytes": 1396,
+      "count": 58,
+      "member_count": 2,
+      "layout": "iS",
+      "roundtrip_equal": true,
+      "type_candidate": "MstVoiceProductFirstPlayReward"
+    },
+    "VoiceResources": {
+      "collection_offset": 3304638,
+      "end_exclusive": 4016657,
+      "bytes": 712019,
+      "count": 11430,
+      "member_count": 3,
+      "layout": "iss",
+      "roundtrip_equal": true,
+      "type_candidate": "MstVoiceResource"
+    }
+  },
+  "model_candidates": {
+    "dress": {
+      "candidate": 3382
+    },
+    "hair": {
+      "candidate": 4043
+    },
+    "accessory": {
+      "candidate": 3279,
+      "unresolved": 140
+    },
+    "headwear": {
+      "candidate": 2283
+    }
+  },
+  "relations": {
+    "CostumeDifferents": {
+      "matched": 394,
+      "total": 394
+    },
+    "HairstyleDifferents": {
+      "matched": 978,
+      "total": 978
+    },
+    "AccessoryDifferents": {
+      "matched": 16,
+      "total": 16
+    },
+    "default_sets": {
+      "MstDefaultCasualCostumeSetId": {
+        "candidate": 29,
+        "no_reference": 13
+      },
+      "MstTracksuitLifeSizeCostumeSetId": {
+        "candidate": 28,
+        "no_reference": 14
+      },
+      "MstTracksuitCbCostumeSetId": {
+        "candidate": 28,
+        "no_reference": 14
+      },
+      "MstDefaultLiveCostumeSetId": {
+        "candidate": 39,
+        "not_applicable": 3
+      }
+    },
+    "set_owner": {
+      "matched": 3260,
+      "total": 3260
+    },
+    "heads": {
+      "matched": 41,
+      "total": 42
+    },
+    "localization": {
+      "CharacterInfos": {
+        "matched": 42,
+        "total": 42
+      },
+      "Costumes": {
+        "matched": 3382,
+        "total": 3382
+      },
+      "Hairstyles": {
+        "matched": 4043,
+        "total": 4043
+      },
+      "Accessories": {
+        "matched": 3419,
+        "total": 3419
+      },
+      "CostumeSets": {
+        "matched": 3260,
+        "total": 3260
+      }
+    }
+  }
+}

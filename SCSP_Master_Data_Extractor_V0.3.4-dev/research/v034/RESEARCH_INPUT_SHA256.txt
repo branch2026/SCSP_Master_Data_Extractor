@@ -1,0 +1,6 @@
+8ea0b0c8b818df603e7236fa01898f21cade751d639640a101efdb45e2d3f9d3  /mnt/data/scsp_inputs/SCSP_Master_Data_Extractor_V0.3.3-dev(1).zip
+aefbb5f7ef285a5291c0715b382e65d47efc159326f6826aa82d2b557f44a1aa  /mnt/data/SCSP-Resource-Downloader-0.1.8.zip
+1c3ba079379bc813f1228ff6a08847cee24354f4ef53b21c9577616859563970  /mnt/data/SCSP_Local_Resource_Extractor_V0.3.2-dev_GUI_Preview.zip
+24b2be3c05898ccf5735298d1ce9ac086df943a2167bf4eaa8f7d4dea0c079fd  /mnt/data/scsp_inputs/official-current-index(1).json
+0ec57e7c09e6f624c4552fe623adb28cee8be29b2c806750c0c9a36db6f777b3  /mnt/data/scsp_inputs/wardrobe-data.json
+65c5142011b4edd6d5ace11bdd6111621b08822fd4565d5f997a1dba408479b5  /mnt/data/SCSPDownloader-win64.zip

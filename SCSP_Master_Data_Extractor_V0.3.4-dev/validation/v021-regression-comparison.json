@@ -1,0 +1,12 @@
+{
+  "checks": {
+    "song_full_object": true,
+    "old_song_mapping": true,
+    "runway_records_all_fields": true,
+    "runway_other_metadata_equal": true,
+    "end_correction": true,
+    "shifted_real_master_test": true,
+    "baseline_counts": true
+  },
+  "passed": true
+}

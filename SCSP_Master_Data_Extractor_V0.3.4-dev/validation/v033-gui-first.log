@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/tmp/v033/gui_test.py", line 9, in <module>
+    assert not a.busy and '119 首 / 402 成员' in a.summary.get(),a.summary.get();assert len(a.masterview.tables)==183;assert len(a.tabs.tabs())==7
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 游戏 2.20.0 / 资源 20006600@cvylmmLAvxVozqD8Vb6jQWo=
+本地化 5,776 表 / 146,071 文本
+歌曲身份 194 / 有名称 193 / RUNWAY 93
+主数据 183 表 / 106,708 记录 · PASS_STRUCTURAL_SAMPLE
+提取成功（样本结构解析，关联仍待验证）
+输出：/tmp/v033/gui-result

@@ -1,0 +1,63 @@
+{
+  "outputs": {
+    "song-names.json": {
+      "baseline_v010": "aca7ea626a7cd13942539c047ad68168337cbf64dc5a08bf363ae85aa8e1aafd",
+      "v020_recorded_baseline": "aca7ea626a7cd13942539c047ad68168337cbf64dc5a08bf363ae85aa8e1aafd",
+      "manual": "aca7ea626a7cd13942539c047ad68168337cbf64dc5a08bf363ae85aa8e1aafd",
+      "gui_manual": "aca7ea626a7cd13942539c047ad68168337cbf64dc5a08bf363ae85aa8e1aafd",
+      "mock_cdn_gui": "aca7ea626a7cd13942539c047ad68168337cbf64dc5a08bf363ae85aa8e1aafd",
+      "all_equal": true
+    },
+    "song-identities.json": {
+      "baseline_v010": "4e45effd3610f5af07f1383ce263b827a38b729144d347b56d810472aaa0c888",
+      "v020_recorded_baseline": "4e45effd3610f5af07f1383ce263b827a38b729144d347b56d810472aaa0c888",
+      "manual": "4e45effd3610f5af07f1383ce263b827a38b729144d347b56d810472aaa0c888",
+      "gui_manual": "4e45effd3610f5af07f1383ce263b827a38b729144d347b56d810472aaa0c888",
+      "mock_cdn_gui": "4e45effd3610f5af07f1383ce263b827a38b729144d347b56d810472aaa0c888",
+      "all_equal": true
+    },
+    "localize-tables.json": {
+      "baseline_v010": "a42262034b16a119ea502c9121599de98ad16268e07d4f4bc9d1395b5971035a",
+      "v020_recorded_baseline": "a42262034b16a119ea502c9121599de98ad16268e07d4f4bc9d1395b5971035a",
+      "manual": "a42262034b16a119ea502c9121599de98ad16268e07d4f4bc9d1395b5971035a",
+      "gui_manual": "a42262034b16a119ea502c9121599de98ad16268e07d4f4bc9d1395b5971035a",
+      "mock_cdn_gui": "a42262034b16a119ea502c9121599de98ad16268e07d4f4bc9d1395b5971035a",
+      "all_equal": true
+    },
+    "runway_mapping.json": {
+      "baseline_v010": "b8c99a807eaef2966da7508e58fee85fef1cddb8c2e1dcd1d5ff7f724a2391c8",
+      "v020_recorded_baseline": "b8c99a807eaef2966da7508e58fee85fef1cddb8c2e1dcd1d5ff7f724a2391c8",
+      "manual": "b8c99a807eaef2966da7508e58fee85fef1cddb8c2e1dcd1d5ff7f724a2391c8",
+      "gui_manual": "b8c99a807eaef2966da7508e58fee85fef1cddb8c2e1dcd1d5ff7f724a2391c8",
+      "mock_cdn_gui": "b8c99a807eaef2966da7508e58fee85fef1cddb8c2e1dcd1d5ff7f724a2391c8",
+      "all_equal": true
+    },
+    "runway_mapping.csv": {
+      "baseline_v010": "92ec143d3e6bd650bc78ccfec2b98a91bba07f0c903e46dc9c1d92e4a5e6bd0f",
+      "v020_recorded_baseline": "92ec143d3e6bd650bc78ccfec2b98a91bba07f0c903e46dc9c1d92e4a5e6bd0f",
+      "manual": "92ec143d3e6bd650bc78ccfec2b98a91bba07f0c903e46dc9c1d92e4a5e6bd0f",
+      "gui_manual": "92ec143d3e6bd650bc78ccfec2b98a91bba07f0c903e46dc9c1d92e4a5e6bd0f",
+      "mock_cdn_gui": "92ec143d3e6bd650bc78ccfec2b98a91bba07f0c903e46dc9c1d92e4a5e6bd0f",
+      "all_equal": true
+    }
+  },
+  "core_unchanged": {
+    "scsp_engine/codec.py": true,
+    "scsp_engine/songs.py": true,
+    "scsp_engine/runway.py": true,
+    "scsp_engine/download_transport.py": true,
+    "common/table_view.py": true,
+    "common/io_utils.py": true,
+    "common/report_view.py": true,
+    "requirements.txt": true
+  },
+  "pipeline_version_only": true,
+  "raw_fixture_equal": {
+    "masterdata.bytes": true,
+    "localizetext.bytes": true
+  },
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "cdn_live": "not verified",
+  "windows": "pending"
+}

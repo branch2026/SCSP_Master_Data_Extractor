@@ -1,0 +1,6 @@
+PASS real GUI extraction, automatic table selection, completed progress and exact output path
+PASS both pane sashes, table filter, text filter, copy and empty result
+PASS numeric sorting, Japanese search, JSON and CSV export, protected paths, all RUNWAY fields
+PASS synthetic 701-row pagination and full-filter export
+PASS output opener target (mocked), new path, readable report, actual failed repeat preserves last result
+GUI_SMOKE_PASS

@@ -1,0 +1,21 @@
+{
+  "unchanged_files": {
+    "scsp_engine/acquisition.py": true,
+    "scsp_engine/download_transport.py": true,
+    "scsp_engine/codec.py": true,
+    "scsp_engine/songs.py": true,
+    "scsp_engine/runway.py": true,
+    "common/table_view.py": true,
+    "common/io_utils.py": true,
+    "requirements.txt": true,
+    "Setup.bat": true,
+    "Start.bat": true,
+    "Run_SelfTest.bat": true,
+    "LICENSE": true
+  },
+  "old_music_objects_equal": {
+    "song-names.json": true,
+    "runway_mapping.json": true
+  },
+  "history_prefix_preserved": true
+}
