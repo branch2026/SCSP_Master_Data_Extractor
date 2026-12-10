@@ -1,0 +1,48 @@
+test_cdn_mock (test_acquisition.AcquisitionTests.test_cdn_mock) ... ok
+test_cdn_oversize (test_acquisition.AcquisitionTests.test_cdn_oversize) ... ok
+test_corrupt_same_size_no_hash (test_acquisition.AcquisitionTests.test_corrupt_same_size_no_hash) ... ok
+test_duplicate (test_acquisition.AcquisitionTests.test_duplicate) ... ok
+test_existing_no_overwrite (test_acquisition.AcquisitionTests.test_existing_no_overwrite) ... ok
+test_game_overlap (test_acquisition.AcquisitionTests.test_game_overlap) ... ok
+test_index_changed_no_publish (test_acquisition.AcquisitionTests.test_index_changed_no_publish) ... ok
+test_memory_only_before_publish (test_acquisition.AcquisitionTests.test_memory_only_before_publish) ... ok
+test_read_fallback (test_acquisition.AcquisitionTests.test_read_fallback) ... ok
+test_retry_after_long_wait (test_acquisition.AcquisitionTests.test_retry_after_long_wait) ... ok
+test_retry_and_403 (test_acquisition.AcquisitionTests.test_retry_and_403) ... ok
+test_second_failure_no_publish (test_acquisition.AcquisitionTests.test_second_failure_no_publish) ... ok
+test_short_body_retry (test_acquisition.AcquisitionTests.test_short_body_retry) ... ok
+test_ssl_style_file_not_found_retry (test_acquisition.AcquisitionTests.test_ssl_style_file_not_found_retry) ... ok
+test_three_network_failures (test_acquisition.AcquisitionTests.test_three_network_failures) ... ok
+test_wrong_hash (test_acquisition.AcquisitionTests.test_wrong_hash) ... ok
+test_wrong_key (test_acquisition.AcquisitionTests.test_wrong_key) ... ok
+test_nbsp_search (test_common.CommonTests.test_nbsp_search) ... ok
+test_numeric_sort (test_common.CommonTests.test_numeric_sort) ... ok
+test_partial_report (test_common.CommonTests.test_partial_report) ... ok
+test_text_sort (test_common.CommonTests.test_text_sort) ... ok
+test_codec (test_core.Core.test_codec) ... ok
+test_duplicate (test_core.Core.test_duplicate) ... ok
+test_json (test_core.Core.test_json) ... ok
+test_locale (test_core.Core.test_locale) ... ok
+test_runway_ambiguous_truncated (test_core.Core.test_runway_ambiguous_truncated) ... ok
+test_runway_offset (test_core.Core.test_runway_offset) ... ok
+test_song (test_core.Core.test_song) ... ok
+test_actual_parser_gap_and_fix (test_headwear_icons.HeadwearIcons.test_actual_parser_gap_and_fix) ... ok
+test_ambiguous_icon (test_headwear_icons.HeadwearIcons.test_ambiguous_icon) ... ok
+test_bad_file_key (test_headwear_icons.HeadwearIcons.test_bad_file_key) ... ok
+test_first_missing_second_valid (test_headwear_icons.HeadwearIcons.test_first_missing_second_valid) ... ok
+test_link_required (test_headwear_icons.HeadwearIcons.test_link_required) ... ok
+test_other_character (test_headwear_icons.HeadwearIcons.test_other_character) ... ok
+test_pipeline_output_contract (test_headwear_icons.HeadwearIcons.test_pipeline_output_contract) ... ok
+test_production_build_exports (test_headwear_icons.HeadwearIcons.test_production_build_exports) ... ok
+test_recomputed_key_mismatch (test_headwear_icons.HeadwearIcons.test_recomputed_key_mismatch) ... ok
+test_repeat (test_headwear_icons.HeadwearIcons.test_repeat) ... ok
+test_report_summary (test_headwear_icons.HeadwearIcons.test_report_summary) ... ok
+test_reverse_link_required (test_headwear_icons.HeadwearIcons.test_reverse_link_required) ... ok
+test_shared_headwear (test_headwear_icons.HeadwearIcons.test_shared_headwear) ... ok
+test_version_mismatch (test_headwear_icons.HeadwearIcons.test_version_mismatch) ... ok
+test_wrong_icon_type_or_owner (test_headwear_icons.HeadwearIcons.test_wrong_icon_type_or_owner) ... ok
+
+----------------------------------------------------------------------
+Ran 43 tests in 0.121s
+
+OK

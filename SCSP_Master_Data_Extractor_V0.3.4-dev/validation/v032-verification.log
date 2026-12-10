@@ -1,0 +1,67 @@
+读取资源索引……
+游戏 2.20.0 / 资源 20006600@cvylmmLAvxVozqD8Vb6jQWo= / 195,513 条索引
+masterdata.bytes: 1,052,717 → 4,033,403 字节
+localizetext.bytes: 1,909,940 → 9,054,832 字节
+本地化表 5,776 / 文本 146,071 / 歌曲身份 194 / 名称 193
+RUNWAY: 93 条，偏移 2808948–2812949（不含终点）
+尝试已验证 Schema，资源版本无需固定；每次执行结构及关联校验。
+主数据：183 表 / 106,708 记录 / 4,033,403 字节；逐字节重编码一致；未解决关联 141 项
+结果已写入: /tmp/v032_final
+{
+  "checks": {
+    "structure": true,
+    "unique_full_identity": true,
+    "collision_count": true,
+    "all_explicit_slots": true,
+    "all_derived_memberships": true,
+    "hair_candidates_same_index": true,
+    "viewer_candidates": true,
+    "unchanged_8_json": true,
+    "unchanged_runway_csv": true,
+    "all_legacy_wardrobe_fields": true,
+    "all_legacy_viewer_fields": true,
+    "four_samples": true,
+    "mixed_version_rejected": true
+  },
+  "passed": true,
+  "samples": [
+    {
+      "character": "01",
+      "outfit": 1001,
+      "pass": true
+    },
+    {
+      "character": "01",
+      "outfit": 1002,
+      "pass": true
+    },
+    {
+      "character": "02",
+      "outfit": 2001,
+      "pass": true
+    },
+    {
+      "character": "03",
+      "outfit": 3001,
+      "pass": true
+    }
+  ],
+  "association_counts": {
+    "cross_group_numeric_ids": 2331,
+    "group_ids_with_multiple_characters": 0,
+    "explicit_slots": {
+      "empty": 3773,
+      "matched_same_character": 2610
+    },
+    "derived_headwear_memberships": {
+      "matched_same_character": 2193
+    },
+    "hair_rows_with_multiple_candidates": 2295
+  },
+  "input_sha256": {
+    "scsp-index.json": "788b75236734765c5b029eb926a9fc7a81477df908016558eb98104028d0cded",
+    "masterdata.bytes": "65145114f59f9ec8e7ed8989a4ba9cfd55c85352e72b0a9681d09dca719dae22",
+    "localizetext.bytes": "7a00e804484c8b98ccd102ce3cddc90ec8345f3a0dbe8f4d56df16a2c34079c8"
+  },
+  "scope": "20006600 raw to export; no Unity or Windows execution of this version"
+}

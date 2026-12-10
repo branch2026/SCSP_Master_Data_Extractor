@@ -1,0 +1,12 @@
+test_codec (test_core.Core.test_codec) ... ok
+test_duplicate (test_core.Core.test_duplicate) ... ok
+test_json (test_core.Core.test_json) ... ok
+test_locale (test_core.Core.test_locale) ... ok
+test_runway_ambiguous_truncated (test_core.Core.test_runway_ambiguous_truncated) ... ok
+test_runway_offset (test_core.Core.test_runway_offset) ... ok
+test_song (test_core.Core.test_song) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.004s
+
+OK

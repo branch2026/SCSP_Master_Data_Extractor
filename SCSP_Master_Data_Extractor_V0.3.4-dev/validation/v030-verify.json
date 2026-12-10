@@ -1,0 +1,42 @@
+{
+  "passed": true,
+  "checks": {
+    "deterministic_outputs": {
+      "master-tables.json": true,
+      "master-schema.json": true,
+      "character-data.json": true,
+      "wardrobe-data.json": true,
+      "coverage.json": true,
+      "unresolved.json": true,
+      "export-manifest.json": true,
+      "viewer-catalog-candidates.json": true,
+      "song-names.json": true,
+      "song-identities.json": true,
+      "runway_mapping.json": true,
+      "runway_mapping.csv": true,
+      "localize-tables.json": true
+    },
+    "roundtrip_sha256_matches": true,
+    "continuous_coverage": true,
+    "versions_match": true,
+    "no_runtime_ready_claim": true,
+    "same_version_candidates": true,
+    "all_parts_resolved_to_records": true,
+    "all_sample_counts": true,
+    "four_sample_legacy_base_and_index_candidates": {
+      "1001": true,
+      "1002": true,
+      "2001": true,
+      "3001": true
+    },
+    "negative": {
+      "truncated": true,
+      "root_header": true,
+      "record_header": true,
+      "trailing": true,
+      "wrong_version": true
+    },
+    "unresolved_preserved": true
+  },
+  "scope": "real 20006550, two independent extraction runs, old index negative control; no Unity/Windows runtime or CDN live validation"
+}

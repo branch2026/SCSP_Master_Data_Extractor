@@ -1,0 +1,4 @@
+PASS six tabs, real raw local cache acquisition, directory opener target (mocked), independent transfer
+PASS injected CDN transport with real raw bytes, two exact URLs, transfer and real extraction
+PASS failed acquisition does not overwrite previous files or replace prior parsed view
+ACQUISITION_SMOKE_PASS
