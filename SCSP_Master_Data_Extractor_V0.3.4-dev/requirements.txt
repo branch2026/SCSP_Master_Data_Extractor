@@ -1,2 +1,0 @@
-cryptography==46.0.4
-lz4==4.4.5

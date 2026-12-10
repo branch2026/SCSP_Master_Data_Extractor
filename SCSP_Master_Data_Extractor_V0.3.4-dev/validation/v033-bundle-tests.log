@@ -1,3 +1,0 @@
-PASS rejection wrong_version ValueError 编队 ZIP 与当前资源索引版本或 SHA-256 不一致
-PASS rejection corrupt RuntimeError LZ4F_decompress failed with code: ERROR_maxBlockSize_invalid
-PASS partial verified payloads 118, one missing, 3 NPC
